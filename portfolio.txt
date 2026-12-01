@@ -1,0 +1,4 @@
+===== STOCK PORTFOLIO =====
+AAPL | Quantity: 2 | Price: 180 | Total: 360
+
+Total Investment Value: 360
