@@ -31,7 +31,7 @@ This is a Python-based Stock Portfolio Tracker that calculates the total investm
 5. Run the command:
 
 ```bash
-py stock_tracker.py
+py stock.py
 ```
 
 ## Output
